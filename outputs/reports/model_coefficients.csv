@@ -1,0 +1,12 @@
+Model,Feature,Coefficient
+Simple Regression,Intercept,0.4445972916907879
+Simple Regression,MedInc,0.4193384939381271
+Multiple Regression,Intercept,-37.02327770606405
+Multiple Regression,MedInc,0.4486749096657175
+Multiple Regression,HouseAge,0.009724257517905038
+Multiple Regression,AveRooms,-0.12332334282795937
+Multiple Regression,AveBedrms,0.7831449067929716
+Multiple Regression,Population,-2.0296205801330347e-06
+Multiple Regression,AveOccup,-0.003526318487134326
+Multiple Regression,Latitude,-0.4197924865883591
+Multiple Regression,Longitude,-0.4337080649639867

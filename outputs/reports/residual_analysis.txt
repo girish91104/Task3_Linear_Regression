@@ -1,0 +1,30 @@
+RESIDUAL ANALYSIS REPORT
+=============================================
+
+RESIDUAL STATISTICS
+count    4128.000000
+mean        0.003479
+std         0.745664
+min        -9.875331
+25%        -0.460935
+50%        -0.122439
+75%         0.312442
+max         4.148388
+Name: MedHouseVal, dtype: float64
+
+MEAN RESIDUAL
+0.003479
+
+MULTICOLLINEARITY - VIF
+   Feature      VIF
+    MedInc 2.501295
+  HouseAge 1.241254
+  AveRooms 8.342786
+ AveBedrms 6.994995
+Population 1.138125
+  AveOccup 1.008324
+  Latitude 9.297624
+ Longitude 8.962263
+
+VIF INTERPRETATION
+VIF values near 1 generally indicate low multicollinearity. Higher values indicate stronger relationships with other predictors. A VIF above 5 is often used as a warning threshold, not an absolute rule.
